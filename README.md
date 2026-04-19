@@ -131,13 +131,5 @@ src/
 * UX improvements through animations and feedback
 * Structuring a real-world e-commerce frontend
 
-##  Author
-
-**Sahil**
-
-##  License
-
-This project is created for **learning and portfolio purposes**.
-
 
 
